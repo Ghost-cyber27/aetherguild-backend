@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+slowapi
+supabase
+python-dotenv
+python-jose
+pwdlib[argon2]
+email-validator
+sqlalchemy
+psycopg[binary]
+
